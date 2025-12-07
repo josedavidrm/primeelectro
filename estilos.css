@@ -1,0 +1,109 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+
+.navbar {
+    background: #0a0f24;
+    padding: 15px 40px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #00aaff;
+}
+
+
+.titulo {
+    text-align: center;
+    margin-top: 30px;
+    color: #0a0f24;
+}
+
+
+.contenedor {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
+.nombre {
+    font-size: 19px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.precio {
+    font-size: 20px;
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    font-size: 16px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #0a0f24;
+    color: white;
+    margin-top: 40px;
+}
